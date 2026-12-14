@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<permissions>
+    <user-permissions package="com.google.android.youtube.tv" debug="0">
+        <permission name="android.permission.RECORD_AUDIO"/>
+        <permission name="android.permission.CAPTURE_AUDIO_OUTPUT"/>
+        <permission name="android.permission.CAPTURE_AUDIO_HOTWORD"/>
+    </user-permissions>
+    <user-permissions package="com.google.android.gms">
+        <permission name="android.permission.BLUETOOTH_CONNECT"/>
+    </user-permissions>
+</permissions>

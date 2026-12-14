@@ -6,14 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/droidlogic/at30ao
 
 PRODUCT_COPY_FILES += \
-    vendor/droidlogic/at30ao/proprietary/etc/audio_effects.conf:$(TARGET_COPY_OUT_SYSTEM)/etc/audio_effects.conf \
-    vendor/droidlogic/at30ao/proprietary/etc/seccomp_policy/mediacodec.policy:$(TARGET_COPY_OUT_SYSTEM)/etc/seccomp_policy/mediacodec.policy \
-    vendor/droidlogic/at30ao/proprietary/lib/libmedia_codeclist.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libmedia_codeclist.so \
-    vendor/droidlogic/at30ao/proprietary/lib/libstagefright_bufferpool@2.0.1.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libstagefright_bufferpool@2.0.1.so \
-    vendor/droidlogic/at30ao/proprietary/lib/libstagefright_bufferqueue_helper_novndk.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libstagefright_bufferqueue_helper_novndk.so \
-    vendor/droidlogic/at30ao/proprietary/lib/libstagefright_codecbase.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libstagefright_codecbase.so \
-    vendor/droidlogic/at30ao/proprietary/lib/libstagefright_framecapture_utils.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libstagefright_framecapture_utils.so \
-    vendor/droidlogic/at30ao/proprietary/lib/libstagefright_surface_utils.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libstagefright_surface_utils.so \
     vendor/droidlogic/at30ao/proprietary/odm/etc/ms12/libdolbyms12.so:$(TARGET_COPY_OUT_ODM)/etc/ms12/libdolbyms12.so \
     vendor/droidlogic/at30ao/proprietary/odm/lib/libHwAudio_dcvdec.so:$(TARGET_COPY_OUT_ODM)/lib/libHwAudio_dcvdec.so \
     vendor/droidlogic/at30ao/proprietary/odm/lib/libHwAudio_dtshd.so:$(TARGET_COPY_OUT_ODM)/lib/libHwAudio_dtshd.so \
@@ -23,6 +15,7 @@ PRODUCT_COPY_FILES += \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/DecInfo_test:$(TARGET_COPY_OUT_VENDOR)/bin/DecInfo_test \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/aiccmd:$(TARGET_COPY_OUT_VENDOR)/bin/aiccmd \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/amlMpPlayerDemo.vendor:$(TARGET_COPY_OUT_VENDOR)/bin/amlMpPlayerDemo.vendor \
+    vendor/droidlogic/at30ao/proprietary/vendor/bin/awk:$(TARGET_COPY_OUT_VENDOR)/bin/awk \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/bdt_unisoc:$(TARGET_COPY_OUT_VENDOR)/bin/bdt_unisoc \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/boringssl_self_test32:$(TARGET_COPY_OUT_VENDOR)/bin/boringssl_self_test32 \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/dolby_fw_dolbyms12:$(TARGET_COPY_OUT_VENDOR)/bin/dolby_fw_dolbyms12 \
@@ -65,6 +58,7 @@ PRODUCT_COPY_FILES += \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/hw/wpa_supplicant:$(TARGET_COPY_OUT_VENDOR)/bin/hw/wpa_supplicant \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/iwpriv:$(TARGET_COPY_OUT_VENDOR)/bin/iwpriv \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/lcdhelper:$(TARGET_COPY_OUT_VENDOR)/bin/lcdhelper \
+    vendor/droidlogic/at30ao/proprietary/vendor/bin/logwrapper:$(TARGET_COPY_OUT_VENDOR)/bin/logwrapper \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/meson_display_client:$(TARGET_COPY_OUT_VENDOR)/bin/meson_display_client \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/miracast_hdcp2:$(TARGET_COPY_OUT_VENDOR)/bin/miracast_hdcp2 \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/remotecfg:$(TARGET_COPY_OUT_VENDOR)/bin/remotecfg \
@@ -73,6 +67,7 @@ PRODUCT_COPY_FILES += \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/rtkcmd:$(TARGET_COPY_OUT_VENDOR)/bin/rtkcmd \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/screencatch:$(TARGET_COPY_OUT_VENDOR)/bin/screencatch \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/screencontrol:$(TARGET_COPY_OUT_VENDOR)/bin/screencontrol \
+    vendor/droidlogic/at30ao/proprietary/vendor/bin/sh:$(TARGET_COPY_OUT_VENDOR)/bin/sh \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/systemcontrol:$(TARGET_COPY_OUT_VENDOR)/bin/systemcontrol \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/tcondump:$(TARGET_COPY_OUT_VENDOR)/bin/tcondump \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/tee-supplicant:$(TARGET_COPY_OUT_VENDOR)/bin/tee-supplicant \
@@ -81,6 +76,8 @@ PRODUCT_COPY_FILES += \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/tee_preload_fw:$(TARGET_COPY_OUT_VENDOR)/bin/tee_preload_fw \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/tee_provision:$(TARGET_COPY_OUT_VENDOR)/bin/tee_provision \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/tee_stest:$(TARGET_COPY_OUT_VENDOR)/bin/tee_stest \
+    vendor/droidlogic/at30ao/proprietary/vendor/bin/toolbox:$(TARGET_COPY_OUT_VENDOR)/bin/toolbox \
+    vendor/droidlogic/at30ao/proprietary/vendor/bin/toybox_vendor:$(TARGET_COPY_OUT_VENDOR)/bin/toybox_vendor \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/tspacktest:$(TARGET_COPY_OUT_VENDOR)/bin/tspacktest \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/tvserver:$(TARGET_COPY_OUT_VENDOR)/bin/tvserver \
     vendor/droidlogic/at30ao/proprietary/vendor/bin/vadservice:$(TARGET_COPY_OUT_VENDOR)/bin/vadservice \
@@ -195,7 +192,6 @@ PRODUCT_COPY_FILES += \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/firmware/lmacfw_rf_8800dc.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/lmacfw_rf_8800dc.bin \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/firmware/m2d_ota.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/m2d_ota.bin \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/framerate.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/framerate.cfg \
-    vendor/droidlogic/at30ao/proprietary/vendor/etc/fstab.amlogic:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.amlogic \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/gralloc/cam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/cam.xml \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/gralloc/dpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu.xml \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/gralloc/dpu_aeu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu_aeu.xml \
@@ -275,6 +271,15 @@ PRODUCT_COPY_FILES += \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/ms12_tuning.dat:$(TARGET_COPY_OUT_VENDOR)/etc/ms12_tuning.dat \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/ms12_tuning.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ms12_tuning.xml \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/msd_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/msd_audio_policy_configuration.xml \
+    vendor/droidlogic/at30ao/proprietary/vendor/etc/permissions/android.hardware.hardware_keystore.amlogic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.hardware_keystore.amlogic.xml \
+    vendor/droidlogic/at30ao/proprietary/vendor/etc/permissions/android.software.cant_save_state.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.cant_save_state.xml \
+    vendor/droidlogic/at30ao/proprietary/vendor/etc/permissions/aosp_excluded_hardware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/aosp_excluded_hardware.xml \
+    vendor/droidlogic/at30ao/proprietary/vendor/etc/permissions/com.droidlogic.appinstaller.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.droidlogic.appinstaller.xml \
+    vendor/droidlogic/at30ao/proprietary/vendor/etc/permissions/droidlogic.dtvkit.software.core.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/droidlogic.dtvkit.software.core.xml \
+    vendor/droidlogic/at30ao/proprietary/vendor/etc/permissions/droidlogic.software.core.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/droidlogic.software.core.xml \
+    vendor/droidlogic/at30ao/proprietary/vendor/etc/permissions/droidlogic.tv.software.core.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/droidlogic.tv.software.core.xml \
+    vendor/droidlogic/at30ao/proprietary/vendor/etc/permissions/prime.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/prime.xml \
+    vendor/droidlogic/at30ao/proprietary/vendor/etc/permissions/user-permissions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/user-permissions.xml \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml \
     vendor/droidlogic/at30ao/proprietary/vendor/etc/remote.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/remote.cfg \
@@ -521,6 +526,11 @@ PRODUCT_COPY_FILES += \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.audio@7.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.audio@7.0-impl.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.audio@7.1-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.audio@7.1-impl.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.bluetooth.audio@2.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.bluetooth.audio@2.0-impl.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.bluetooth@1.0-impl-droidlogic.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.bluetooth@1.0-impl-droidlogic.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.boot@1.0-impl-1.2.droidlogic.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.boot@1.0-impl-1.2.droidlogic.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.health@2.0-impl-2.1.droidlogic.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.health@2.0-impl-2.1.droidlogic.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.ir@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.ir@1.0-impl.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.tv.cec@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.tv.cec@1.0-impl.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/hw/android.hardware.tv.input@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.tv.input@1.0-impl.so \
@@ -683,15 +693,22 @@ PRODUCT_COPY_FILES += \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/mediacas/libclearkeycasplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediacas/libclearkeycasplugin.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libdrmclearkeyplugin.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/shared-file-region-aidl-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib/shared-file-region-aidl-cpp.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libaudiopreprocessing.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libaudiopreprocessing.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libbalance.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libbalance.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libbundlewrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libbundlewrapper.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libdownmix.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libdownmix.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libdpe.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libdpe.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libdynproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libdynproc.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libeffectproxy.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libeffectproxy.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libhapticgenerator.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libhapticgenerator.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libhpeqwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libhpeqwrapper.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libldnhncr.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libldnhncr.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libms12v2dapwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libms12v2dapwrapper.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libreverbwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libreverbwrapper.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libtreblebasswrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libtreblebasswrapper.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libvirtualsurround.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libvirtualsurround.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libvirtualx.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libvirtualx.so \
+    vendor/droidlogic/at30ao/proprietary/vendor/lib/soundfx/libvisualizer.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libvisualizer.so \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/teetz/1987f328-1755-9321-5441-43494343544c.ta:$(TARGET_COPY_OUT_VENDOR)/lib/teetz/1987f328-1755-9321-5441-43494343544c.ta \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/teetz/2088528d-102a-4716-b940-23fd9be04adf.ta:$(TARGET_COPY_OUT_VENDOR)/lib/teetz/2088528d-102a-4716-b940-23fd9be04adf.ta \
     vendor/droidlogic/at30ao/proprietary/vendor/lib/teetz/2c1a33c0-44cc-11e5-bc3b-0002a5d5c51b.ta:$(TARGET_COPY_OUT_VENDOR)/lib/teetz/2c1a33c0-44cc-11e5-bc3b-0002a5d5c51b.ta \
@@ -744,32 +761,4 @@ PRODUCT_PACKAGES += \
     droidlogic-tv \
     droidlogic.dtvkit.software.core \
     droidlogic.software.core \
-    droidlogic.tv.software.core \
-    android.hardware.atrace@1.0-service \
-    android.hardware.boot@1.2.droidlogic \
-    android.hardware.cas@1.2-service \
-    android.hardware.drm-service.clearkey \
-    android.hardware.gatekeeper@1.0-service.amlogic \
-    android.hardware.graphics.composer@2.4-service.droidlogic \
-    android.hardware.health@2.1-service.droidlogic \
-    android.hardware.ir-service.droidlogic \
-    android.hardware.oemlock-service.droidlogic \
-    android.hardware.oemlock@1.0-service.droidlogic \
-    android.hardware.power-service \
-    android.hardware.security.keymint-service.amlogic \
-    android.hardware.thermal@2.0-service.droidlogic \
-    android.hardware.usb.gadget@1.2-service.droidlogic \
-    android.hardware.usb@1.0-service \
-    android.hardware.wifi.hostapd \
-    android.hardware.wifi.supplicant \
-    android.hardware.wifi@1.0-service.droidlogic \
-    bluetooth_audio \
-    dumpstate-default.droidlogic \
-    lights \
-    manifest_android.hardware.drm-service.widevine \
-    manifest_android.hardware.drm@1.4-service.playready \
-    manifest_tv \
-    memtrack-amlogic \
-    vendor.amlogic.hardware.dtvkitserver@1.0 \
-    vendor.amlogic.hardware.screencontrol@1.0 \
-    vendor.amlogic.hardware.subtitleserver@1.0
+    droidlogic.tv.software.core

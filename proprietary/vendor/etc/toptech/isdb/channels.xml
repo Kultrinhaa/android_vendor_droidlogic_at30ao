@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dvb_records>
+ <nvm_settings>
+  <country data="6451809"/>
+ </nvm_settings>
+ <network net_id="2000" profile_type="broadcast">
+  <isdbt_transport bwidth="6" orig_net_id="1999" tran_id="2004" version="2" freq="195143000">
+   <service name="Cbars 100" type="tv" serv_id="1" serv_lcn="65535" alloc_lcn="2561" fav_groups="0" hidden="0" selectable="1" locked="0" scrambled="0" sched_disabled="0" pf_disabled="0" edit_lcn="0" freesat_id="32768" region_id="0" accessible="1" bisskey=""/>
+  </isdbt_transport>
+ </network>
+ <atv_records>
+  <atv_servce name="8" type="4" alloc_lcn="8" serv_lcn="0" freq="181250000" tran_id="0" standard="134221824" aud_mod="4096" sound_sys="16777215"/>
+ </atv_records>
+</dvb_records>

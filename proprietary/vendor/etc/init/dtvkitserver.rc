@@ -1,0 +1,12 @@
+on post-fs-data
+    mkdir /data/vendor/dtvkit 0770 root root
+    mkdir /data/vendor/oad 0775 root root
+    insmod /vendor/lib/modules/afd_module.ko
+    chmod 777 /data/vendor/dtvkit/DtvDeviceState
+    write /data/vendor/dtvkit/DtvDeviceState FALSE
+    start dtvkit
+
+service dtvkit /vendor/bin/hw/dtvkitserver
+    class core
+    user root
+    group system wakelock media_rw mediadrm root

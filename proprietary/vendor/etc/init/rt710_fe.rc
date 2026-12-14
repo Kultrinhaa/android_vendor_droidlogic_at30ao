@@ -1,0 +1,2 @@
+on post-fs-data
+    insmod /vendor/lib/modules/rt710_fe.ko

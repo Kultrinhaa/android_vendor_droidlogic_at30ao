@@ -1,0 +1,29 @@
+android-rpcservice
+commit 83bf47728d41ac35113a8cf5a96be05b21b42570
+Date:   Wed May 29 14:27:07 2024 +0800
+DVBCore
+commit fc8685240c1048e254ccf323645dce72ee774440
+Date:   Tue Sep 10 14:23:48 2024 +0800
+dtvkit-amlogic
+commit 644b4aa8fe04c35e4d17ea248bcb952098e7fbd3
+Date:   Mon Jun 3 09:39:21 2024 +0000
+    (cherry picked from commit a55d8ed4d2a296211ce6f7b1fe9e5c88e0595113)
+CI-Plus
+commit 91b6591a37bc9bb04c960aed8f21437ac31fe196
+Date:   Thu May 9 22:55:43 2024 -0700
+CERT
+commit 4fe196b63af96f093ba7833c9a726a9241634307
+Date:   Fri Jun 28 16:12:02 2024 +0800
+DSMCC
+commit 63282a8142197c73782f0fa0e6754977c0d55631
+Date:   Fri Mar 8 14:25:30 2024 +0800
+MHEG5
+commit 7b22085658562665b0afeb0bba6ed1bbacc4f5b9
+Date:   Fri Mar 8 14:31:05 2024 +0800
+ISDB
+commit 196f8f1f029de5c562711c1cd50dde40a1a3d021
+Date:   Tue Sep 10 19:58:54 2024 -0700
+ATSC
+ATV
+commit 708e0954d6b5d5cfd54c4c13e41a77a7676b7139
+Date:   Mon Apr 29 06:24:23 2024 +0000

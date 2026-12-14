@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dvb_records>
+ <nvm_settings>
+  <country data="6579573"/>
+ </nvm_settings>
+ <lnb type="universal" power="on" is22k="2" is12v="0" pulse_pos="1" diseqc_pos="0" diseqc_tone="off" cswitch="off" uswitch="0" issmatv="0" repeats="0" diseqc2_abilities="0" unicable="0" unicable_if="1284" unicable_chan="0" unicable_posb="0" name="1">
+  <lnb_band polarity="horizontal" min_frequency="0" max_frequency="0" lo_frequency="9750" lnb_voltage="18V" is22_khz="off"/>
+  <lnb_band polarity="vertical" min_frequency="0" max_frequency="0" lo_frequency="9750" lnb_voltage="14V" is22_khz="off"/>
+  <lnb_band polarity="horizontal" min_frequency="0" max_frequency="0" lo_frequency="10600" lnb_voltage="18V" is22_khz="on"/>
+  <lnb_band polarity="vertical" min_frequency="0" max_frequency="0" lo_frequency="10600" lnb_voltage="14V" is22_khz="on"/>
+  <satellite name="TURKSAT 3A/4A" dish_pos="1" long_pos="420" east_west="1">
+   <network name="R&amp;S Network" net_id="2000" profile_type="broadcast" CAM_onet="0" CAM_id="0">
+    <sat_transport symrate="21373" polarity="vertical" fec_code="auto" fec_type="auto" modulation="qpsk" dvb_s2="0" orig_net_id="1999" tran_id="2004" version="2" freq="10784">
+     <service name="Cbars 100" type="tv" serv_id="1" serv_lcn="65535" alloc_lcn="3000" fav_groups="0" hidden="0" selectable="1" locked="0" scrambled="0" sched_disabled="0" pf_disabled="0" edit_lcn="1" freesat_id="32768" region_id="0" accessible="1" bisskey=""/>
+    </sat_transport>
+   </network>
+  </satellite>
+ </lnb>
+ <network name="DVB-T" net_id="12307" profile_type="broadcast" CAM_onet="0" CAM_id="0">
+  <terr_transport bwidth="8" terr_type="dvbt2" plp_id="0" offset="0" const="qam64" hier="0" orig_net_id="9018" tran_id="16384" version="13" freq="490000000">
+   <service name="Color Bar" type="tv" serv_id="16960" serv_lcn="65535" alloc_lcn="800" fav_groups="0" hidden="0" selectable="1" locked="0" scrambled="0" sched_disabled="0" pf_disabled="0" edit_lcn="1" freesat_id="32768" region_id="0" accessible="1" bisskey=""/>
+   <service name="Monoscope" type="tv" serv_id="16832" serv_lcn="65535" alloc_lcn="801" fav_groups="0" hidden="0" selectable="1" locked="0" scrambled="0" sched_disabled="0" pf_disabled="0" edit_lcn="1" freesat_id="32768" region_id="0" accessible="1" bisskey=""/>
+   <service name="Moving Picture" type="tv" serv_id="16768" serv_lcn="65535" alloc_lcn="802" fav_groups="0" hidden="0" selectable="1" locked="0" scrambled="0" sched_disabled="0" pf_disabled="0" edit_lcn="1" freesat_id="32768" region_id="0" accessible="1" bisskey=""/>
+  </terr_transport>
+ </network>
+</dvb_records>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dvb_records>
+ <nvm_settings>
+  <country data="6516588"/>
+ </nvm_settings>
+ <network name="DVB-T" net_id="12307" profile_type="broadcast" CAM_onet="0" CAM_id="0">
+  <terr_transport bwidth="6" terr_type="dvbt2" plp_id="0" offset="0" const="qam16" hier="0" lp_code="1_2" hp_code="1_2" orig_net_id="9018" tran_id="16384" version="13" freq="515000000">
+   <service name="Color Bar" type="tv" serv_id="16960" serv_lcn="65535" alloc_lcn="1000" fav_groups="0" hidden="0" selectable="1" locked="0" scrambled="0" sched_disabled="0" pf_disabled="0" edit_lcn="1" freesat_id="32768" region_id="0" accessible="1" bisskey=""/>
+   <service name="Monoscope" type="tv" serv_id="16832" serv_lcn="65535" alloc_lcn="1001" fav_groups="0" hidden="0" selectable="1" locked="0" scrambled="0" sched_disabled="0" pf_disabled="0" edit_lcn="1" freesat_id="32768" region_id="0" accessible="1" bisskey=""/>
+   <service name="Moving Picture" type="tv" serv_id="16768" serv_lcn="65535" alloc_lcn="1002" fav_groups="0" hidden="0" selectable="1" locked="0" scrambled="0" sched_disabled="0" pf_disabled="0" edit_lcn="1" freesat_id="32768" region_id="0" accessible="1" bisskey=""/>
+  </terr_transport>
+ </network>
+</dvb_records>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (C) 2015 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<!-- Default Volume Tables included by Audio Policy Configuration file -->
+<!-- Full Default Volume table for all device category -->
+<volumes>
+    <reference name="CUSTOM_VOLUME_CURVE">
+        <point>0,-10000</point>
+        <point>1,-5372</point>
+        <point>2,-5002</point>
+        <point>3,-4632</point>
+        <point>4,-4262</point>
+        <point>5,-3892</point>
+        <point>6,-3522</point>
+        <point>7,-3152</point>
+        <point>8,-2782</point>
+        <point>9,-2412</point>
+        <point>10,-2039</point>
+        <point>11,-2004</point>
+        <point>12,-1969</point>
+        <point>13,-1934</point>
+        <point>14,-1899</point>
+        <point>15,-1864</point>
+        <point>16,-1829</point>
+        <point>17,-1794</point>
+        <point>18,-1759</point>
+        <point>19,-1724</point>
+        <point>20,-1686</point>
+        <point>21,-1651</point>
+        <point>22,-1616</point>
+        <point>23,-1581</point>
+        <point>24,-1546</point>
+        <point>25,-1511</point>
+        <point>26,-1476</point>
+        <point>27,-1441</point>
+        <point>28,-1406</point>
+        <point>29,-1371</point>
+        <point>30,-1333</point>
+        <point>31,-1310</point>
+        <point>32,-1287</point>
+        <point>33,-1264</point>
+        <point>34,-1241</point>
+        <point>35,-1218</point>
+        <point>36,-1195</point>
+        <point>37,-1172</point>
+        <point>38,-1149</point>
+        <point>39,-1126</point>
+        <point>40,-1098</point>
+        <point>41,-1083</point>
+        <point>42,-1068</point>
+        <point>43,-1053</point>
+        <point>44,-1038</point>
+        <point>45,-1023</point>
+        <point>46,-1008</point>
+        <point>47,-993</point>
+        <point>48,-978</point>
+        <point>49,-963</point>
+        <point>50,-941</point>
+        <point>51,-910</point>
+        <point>52,-879</point>
+        <point>53,-848</point>
+        <point>54,-817</point>
+        <point>55,-786</point>
+        <point>56,-755</point>
+        <point>57,-724</point>
+        <point>58,-693</point>
+        <point>59,-662</point>
+        <point>60,-627</point>
+        <point>61,-620</point>
+        <point>62,-613</point>
+        <point>63,-606</point>
+        <point>64,-599</point>
+        <point>65,-592</point>
+        <point>66,-585</point>
+        <point>67,-578</point>
+        <point>68,-571</point>
+        <point>69,-564</point>
+        <point>70,-549</point>
+        <point>71,-530</point>
+        <point>72,-511</point>
+        <point>73,-492</point>
+        <point>74,-473</point>
+        <point>75,-454</point>
+        <point>76,-435</point>
+        <point>77,-416</point>
+        <point>78,-397</point>
+        <point>79,-378</point>
+        <point>80,-352</point>
+        <point>81,-333</point>
+        <point>82,-314</point>
+        <point>83,-295</point>
+        <point>84,-276</point>
+        <point>85,-257</point>
+        <point>86,-238</point>
+        <point>87,-219</point>
+        <point>88,-200</point>
+        <point>89,-181</point>
+        <point>90,-156</point>
+        <point>91,-141</point>
+        <point>92,-126</point>
+        <point>93,-111</point>
+        <point>94,-96</point>
+        <point>95,-81</point>
+        <point>96,-66</point>
+        <point>97,-51</point>
+        <point>98,-36</point>
+        <point>99,-21</point>
+        <point>100,0</point>
+    </reference>
+</volumes>

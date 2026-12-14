@@ -1,0 +1,43 @@
+[
+    {
+        "package_name": "com.droidlogic.dtvkit.inputsource",
+        "service_id": 1,
+        "locked": 0,
+        "internal_provider_flag1": -1,
+        "browsable": 0,
+        "app_link_color": 0,
+        "searchable": 1,
+        "_id": 1,
+        "type": "TYPE_ISDB_T",
+        "scrambled": 0,
+        "internal_provider_data": "{\"custom\":{\"dvbUri\":\"dvb:\\\/\\\/07cf.07d4.0001.0001\",\"hidden\":\"false\",\"network_id\":\"0\",\"frequency\":\"195143000\",\"satellite_info\":\"{\\\"satellite_info_name\\\":\\\"\\\"}\",\"transponder_info\":\"{\\\"transponder_info_display_name\\\":\\\"\\\"}\",\"video_pid\":\"0\",\"video_codec\":\"MPEG\",\"is_data\":\"false\",\"channel_signal_type\":\"ISDB-T\",\"scrambled\":\"0\",\"is_hdtv\":\"0\",\"modulation\":\"6\",\"fec\":\"auto\",\"profile_selectable\":\"true\",\"is_virtual_channel\":\"false\",\"raw_displayname\":\"Cbars 100\",\"raw_displaynumber\":\"2561\",\"category_id\":\"[]\"}}",
+        "service_type": "SERVICE_TYPE_AUDIO_VIDEO",
+        "input_id": "com.droidlogic.dtvkit.inputsource\/.DtvkitTvInput\/HW19",
+        "original_network_id": 1999,
+        "transient": 0,
+        "transport_stream_id": 2004,
+        "display_name": "Cbars 100",
+        "display_number": "2561"
+    },
+    {
+        "package_name": "com.droidlogic.dtvkit.inputsource",
+        "service_id": 0,
+        "locked": 0,
+        "internal_provider_flag1": -1,
+        "internal_provider_flag3": 0,
+        "browsable": 0,
+        "app_link_color": 0,
+        "searchable": 1,
+        "_id": 2,
+        "type": "TYPE_NTSC",
+        "scrambled": 0,
+        "internal_provider_data": "{\"vfmt\":\"134221824\",\"frequency\":\"181250000\",\"video_std\":\"2\",\"audio_std\":\"3\",\"is_auto_std\":\"0\",\"fine_tune\":\"0\",\"audio_compensation\":\"0\",\"is_favourite\":\"0\",\"multi_name\":\"8\",\"unikey\":\"181250000\",\"fe\":\"{\\\"vtd\\\":2,\\\"atd\\\":3,\\\"vfmt\\\":134221824,\\\"freq\\\":181250000,\\\"mode\\\":0,\\\"soundsys\\\":-1}\",\"majorNum\":\"8\",\"minorNum\":\"0\",\"srcId\":\"-1\",\"access\":\"0\",\"hidden\":\"false\",\"set_hidden\":\"0\",\"hideGuide\":\"0\",\"audio_pids\":\"null\",\"AUDIO_FORMATS\":\"null\",\"audio_exts\":\"null\",\"audio_langs\":\"null\",\"audio_track_index\":\"0\",\"audio_out_mode\":\"-1\",\"audio_channel\":\"0\",\"subt_types\":\"0\",\"subt_pids\":\"null\",\"subt_stypes\":\"null\",\"subt_id1s\":\"null\",\"subt_id2s\":\"null\",\"subt_langs\":\"null\",\"subt_track_index\":\"-1\",\"content_ratings\":\"\",\"signal_type\":\"TYPE_ATSC_T\"}",
+        "service_type": "SERVICE_TYPE_AUDIO_VIDEO",
+        "input_id": "com.droidlogic.dtvkit.inputsource\/.DtvkitTvInput\/HW19",
+        "original_network_id": 0,
+        "transient": 0,
+        "transport_stream_id": 0,
+        "display_name": "8",
+        "display_number": "8-0"
+    }
+]
